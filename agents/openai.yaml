@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Launch Readiness"
+  short_description: "Run a release-gate review for agent deployments"
+  default_prompt: "Review this agent system for launch readiness and give me a GO, GO WITH FIXES TRACKED, or NO-GO decision with concrete blockers and non-blocking gaps."
